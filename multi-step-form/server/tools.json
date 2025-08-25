@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Hubspot",
+        "category": "CRM"
+    },
+    {
+        "name": "Evs_Search",
+        "category": "Search"
+    },
+    {
+        "name": "Genie",
+        "category": "AI"
+    },
+    {
+        "name": "Web Search",
+        "category": "Search"
+    },
+    {
+        "name": "Email Integration",
+        "category": "Communication"
+    },
+    {
+        "name": "Calendar Access",
+        "category": "Productivity"
+    },
+    {
+        "name": "File Upload",
+        "category": "Storage"
+    },
+    {
+        "name": "Database Query",
+        "category": "Data"
+    },
+    {
+        "name": "Analytics",
+        "category": "Data"
+    },
+    {
+        "name": "Report Generator",
+        "category": "Productivity"
+    },
+    {
+        "name": "Slack Integration",
+        "category": "Communication"
+    },
+    {
+        "name": "Teams Integration",
+        "category": "Communication"
+    },
+    {
+        "name": "Salesforce",
+        "category": "CRM"
+    },
+    {
+        "name": "Zendesk",
+        "category": "Support"
+    },
+    {
+        "name": "Jira",
+        "category": "Project Management"
+    }
+]

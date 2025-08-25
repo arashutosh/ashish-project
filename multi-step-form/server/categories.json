@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Sales"
+    },
+    {
+        "name": "Customer Service"
+    },
+    {
+        "name": "Technical Support"
+    },
+    {
+        "name": "Marketing"
+    },
+    {
+        "name": "Finance"
+    },
+    {
+        "name": "Healthcare"
+    },
+    {
+        "name": "Research"
+    },
+    {
+        "name": "Education"
+    },
+    {
+        "name": "HR"
+    },
+    {
+        "name": "Operations"
+    }
+]
